@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PET WORLD — uy hayvonlari uchun oziq-ovqat, o'yinchoqlar va aksessuarlar do'koni.">
+  <title>PET WORLD — Sevimli do‘stlaringiz uchun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">🐾 Sevimli do‘stlaringiz uchun mehr bilan tanlangan mahsulotlar</div>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-icon">🐾</span> PET<span>WORLD</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#home">Bosh sahifa</a><a href="#categories">Kategoriyalar</a><a href="#shop">Do‘kon</a>
+      <a href="#care">Parvarish</a><a href="#about">Biz haqimizda</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" title="Rang rejimi">☾</button>
+      <button class="icon-btn" id="favoritesBtn" title="Sevimlilar">♡ <span id="favCount">0</span></button>
+      <button class="cart-btn" id="cartBtn">🛒 Savat <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">🐶 BARCHA UY HAYVONLARI UCHUN</span>
+        <h1>Ularning baxti — <em>bizning</em> baxtimiz.</h1>
+        <p>Sevimli do‘stlaringiz uchun sifatli yemlar, qiziqarli o‘yinchoqlar va mehr bilan tanlangan aksessuarlar.</p>
+        <div class="hero-buttons"><a class="btn primary" href="#shop">Xarid qilish <span>→</span></a><a class="btn secondary" href="#categories">Kategoriyalar</a></div>
+        <div class="hero-proof"><span>⭐ 4.9/5 mijozlar bahosi</span><span>🚚 Qulay yetkazib berish</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-blob"></div>
+        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=900&q=85" alt="Baxtli kuchuk" class="hero-dog">
+        <div class="floating-note note-one">💚 <b>100%</b><small>Mehr bilan</small></div>
+        <div class="floating-note note-two">🐾 <b>50+</b><small>Mahsulot turi</small></div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading"><div><span class="eyebrow">NIMANI IZLAYAPSIZ?</span><h2>Sevimli do‘stingizni tanlang</h2></div><p>Har bir jonivor uchun kerakli mahsulotlar bir joyda.</p></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading"><div><span class="eyebrow">BIZNING DO‘KON</span><h2>Sevimli mahsulotlar</h2></div><span class="product-total" id="productTotal"></span></div>
+      <div class="shop-toolbar">
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Mahsulot qidirish..."></div>
+        <select id="categoryFilter" aria-label="Kategoriya"><option value="all">Barcha kategoriyalar</option></select>
+        <select id="sortSelect" aria-label="Saralash"><option value="featured">Tavsiya etilgan</option><option value="low">Arzonidan</option><option value="high">Qimmatidan</option><option value="rating">Reyting bo‘yicha</option></select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Bu qidiruv bo‘yicha mahsulot topilmadi. Boshqa so‘z bilan urinib ko‘ring.</p>
+    </section>
+
+    <section class="promo">
+      <div><span class="eyebrow">YANGI MIJOZLAR UCHUN</span><h2>Mehr ulashing, <br>quvonch sovg‘a qiling!</h2><p>Do‘stingiz uchun kerakli narsalarni bugunoq toping.</p><a href="#shop" class="btn light-btn">Mahsulotlarni ko‘rish →</a></div>
+      <div class="promo-emoji">🐕 🐈</div>
+    </section>
+
+    <section class="section care-section" id="care">
+      <div class="section-heading"><div><span class="eyebrow">FOYDALI MA’LUMOTLAR</span><h2>Ularni qanday parvarish qilamiz?</h2></div></div>
+      <div class="care-grid">
+        <article class="care-card"><div class="care-emoji">🥣</div><h3>To‘g‘ri ovqatlantirish</h3><p>Hayvonning yoshi, turi va faolligiga mos yem tanlang. Toza suv doimo mavjud bo‘lsin.</p></article>
+        <article class="care-card"><div class="care-emoji">🧼</div><h3>Gigiyena</h3><p>Yotoq joyi, idishlari va o‘yinchoqlarini muntazam tozalab turing.</p></article>
+        <article class="care-card"><div class="care-emoji">🩺</div><h3>Veterinar nazorati</h3><p>Profilaktik ko‘rik va emlashlar bo‘yicha veterinaringiz tavsiyalariga amal qiling.</p></article>
+      </div>
+      <p class="care-disclaimer">Eslatma: bu umumiy tavsiyalar. Hayvoningiz salomatligi bo‘yicha veterinarga murojaat qiling.</p>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-mark">🐾</div><div><span class="eyebrow">BIZ HAQIMIZDA</span><h2>Har bir panja ortida katta mehr bor.</h2><p>PET WORLD — uy hayvonlari hayotini yanada quvonchli qilish uchun yaratilgan demo onlayn do‘kon. Biz qulay xarid tajribasi va do‘stlaringiz uchun foydali mahsulotlarni bir joyga jamladik.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="#home">🐾 PET<span>WORLD</span></a><p>Uy hayvonlaringizga mehr bilan. © <span id="year"></span> PET WORLD</p><a href="#home">Yuqoriga ↑</a></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Savat">
+    <div class="drawer-head"><h2>Savatingiz</h2><button class="close-btn" data-close>✕</button></div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot"><div class="total-line"><span>Jami:</span><strong id="cartTotal">0 so‘m</strong></div><button class="btn primary full" id="checkoutBtn">Buyurtma berish →</button></div>
+  </aside>
+
+  <aside class="drawer" id="favoritesDrawer" aria-label="Sevimlilar">
+    <div class="drawer-head"><h2>Sevimlilar</h2><button class="close-btn" data-close>✕</button></div>
+    <div class="drawer-body" id="favoriteItems"></div>
+  </aside>
+
+  <div class="modal-wrap" id="productModal"><div class="modal product-modal"><button class="close-btn modal-close" data-close>✕</button><div id="productModalContent"></div></div></div>
+  <div class="modal-wrap" id="checkoutModal"><div class="modal checkout-modal"><button class="close-btn modal-close" data-close>✕</button><span class="eyebrow">YETKAZIB BERISH</span><h2>Buyurtmani rasmiylashtirish</h2><form id="checkoutForm">
+    <label>Ism va familiya<input name="name" required minlength="2" placeholder="Ismingiz"></label>
+    <label>Telefon raqami<input name="phone" required type="tel" pattern="[+0-9 ()-]{9,18}" placeholder="+998 90 123 45 67"></label>
+    <label>Manzil<input name="address" required placeholder="Tuman, ko‘cha, uy"></label>
+    <label>To‘lov turi<select name="payment"><option>Naqd pul</option><option>Karta orqali (demo)</option></select></label>
+    <label>Izoh (ixtiyoriy)<textarea name="note" rows="2" placeholder="Qo‘shimcha izoh..."></textarea></label>
+    <div class="checkout-total"><span>Buyurtma summasi</span><b id="checkoutTotal">0 so‘m</b></div>
+    <button class="btn primary full" type="submit">Buyurtmani tasdiqlash</button>
+  </form></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
